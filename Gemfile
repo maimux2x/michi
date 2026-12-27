@@ -7,7 +7,7 @@ gem "bootsnap", require: false
 gem "bootstrap", "~> 5.3.8"
 gem "commonmarker"
 gem "dartsass-rails"
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 gem "importmap-rails"
 gem "jbuilder"
 gem "kamal", require: false
